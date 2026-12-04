@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "MHSex2jw2lw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\OneDrive\\Escritorio\\UG\\SEPTIMO SEMESTRE\\DESARROLLO DE APLICACIONES WEB AVANZADO 7-4\\Proyectos-Finales\\SegundoParcial\\ReparaCellEC\\ReparaCellEC\\ReparaCellEC.API\\ReparaCellEC.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.12\\microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}
